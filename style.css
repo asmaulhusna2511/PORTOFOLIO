@@ -168,6 +168,7 @@ body{
 .isi-about{
     flex: 1.5;
     min-width: 300px;
+    margin-right: 5px;
 }
 
 .isi-about h3{
@@ -187,6 +188,11 @@ body{
 
 .detail-item strong{
     color: #172554;
+    display: inline-block;
+    padding: 6px 12px;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 8px;
+    margin: 6px 8px 6px 0;
 }
 
 .section-title h2{
