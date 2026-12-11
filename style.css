@@ -1,26 +1,26 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-html{
+html {
     scroll-behavior: smooth;
     max-width: 100%;
     overflow-x: hidden;
 }
 
-body{
+body {
     font-family: Arial, Helvetica, sans-serif;
     background-color: #e2e0f0;
 }
 
-.header{
+.header {
     position: sticky;
     top: 0;
     z-index: 100;
-    background-color : white;
-    border-bottom: 1px solid #e2eBf0;
+    background-color: white;
+    border-bottom: 1px solid #e2e8f0;
 }
 
 .navbar {
@@ -34,25 +34,25 @@ body{
     width: 100%;
 }
 
-.logo{
+.logo {
     font-size: 24px;
     font-weight: bold;
     color: #172554;
     text-decoration: none;
 }
 
-.logo span{
+.logo span {
     color: rgb(68, 96, 238);
 }
 
-.nav-menu{
+.nav-menu {
     display: flex;
     align-items: center;
     gap: 25px;
     list-style: none;
 }
 
-.nav-link{
+.nav-link {
     color: #4755b9;
     text-decoration: none;
     font-size: 15px;
@@ -60,12 +60,12 @@ body{
     transition: color 0.3s;
 }
 
-.nav-link:hover{
+.nav-link:hover {
     color: rgb(68, 96, 238);
 }
 
-/* style css */
-.home{
+/* ================= HOME ================= */
+.home {
     min-height: 85vh;
     padding: 80px 20px;
     display: flex;
@@ -76,29 +76,29 @@ body{
     );
 }
 
-.home-content{
+.home-content {
     width: 100%;
     max-width: 800px;
     text-align: center;
 }
 
-.home h1{
+.home h1 {
     color: #2563eb;
     font-size: clamp(20px, 7vw, 70px);
     margin-bottom: 15px;
 }
 
-.home h1 span{
+.home h1 span {
     color: rgb(68, 96, 238);
 }
 
-.home h2{
+.home h2 {
     color: rgb(49, 62, 116);
     font-size: clamp(18px, 3vw, 25px);
     margin-bottom: 20px;
 }
 
-.home-buttons{
+.home-buttons {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
@@ -114,42 +114,42 @@ body{
     transition: 0.3s;
 }
 
-.btn-primary{
+.btn-primary {
     color: white;
     background-color: #2563eb;
 }
 
-.btn-primary:hover{
+.btn-primary:hover {
     background-color: #1d4ed8;
 }
 
-.btn-outline{
+.btn-outline {
     color: #2563eb;
-    border: 1px  solid #2563eb;
+    border: 1px solid #2563eb;
 }
 
-.btn-outline:hover{
+.btn-outline:hover {
     color: white;
     background-color: #2563eb;
 }
 
-/* about */
-.section{
+/* ================= ABOUT ================= */
+.section {
     padding: 80px 0;
 }
 
-.container{
+.container {
     max-width: 1100px;
     margin: 0 auto;
     padding: 0 20px;
 }
 
-.section-title{
+.section-title {
     text-align: center;
     margin-bottom: 50px;
 }
 
-.pembungkus-about{
+.pembungkus-about {
     display: flex;
     align-items: center;
     gap: 50px;
@@ -157,31 +157,32 @@ body{
     justify-content: center;
 }
 
-.about-gambar{
+.about-gambar {
     flex: 1;
     min-width: 260px;
     text-align: center;
 }
-.about-gambar img{
+
+.about-gambar img {
     width: 280px;
     height: 280px;
     object-fit: cover;
     border-radius: 20px;
 }
 
-.isi-about{
+.isi-about {
     flex: 1.5;
     min-width: 300px;
     margin-right: 5px;
 }
 
-.isi-about h3{
+.isi-about h3 {
     font-size: 24px;
     color: #172554;
     margin-bottom: 15px;
 }
 
-.detail-about{
+.detail-about {
     display: flex;
     flex-direction: column;
     gap: 8px;
@@ -190,7 +191,7 @@ body{
     border-top: 1px solid grey;
 }
 
-.detail-item strong{
+.detail-item strong {
     color: #172554;
     display: inline-block;
     padding: 6px 12px;
@@ -199,24 +200,25 @@ body{
     margin: 6px 8px 6px 0;
 }
 
-.section-title h2{
+.section-title h2 {
     font-size: 32px;
     color: #172554;
     margin-bottom: 10px;
 }
 
-.section-title h2 span{
+.section-title h2 span {
     color: #2563eb;
 }
 
-.section-title p{
+.section-title p {
     color: #475569;
     font-size: 16px;
 }
 
-.bg-light{
+.bg-light {
     background-color: #f8fafc;
 }
+
 /* ================= SKILLS ================= */
 .skills-grid {
     display: grid;
@@ -284,7 +286,7 @@ body{
     width: 100%;
     height: 200px;
     object-fit: cover;
-    background-color: #cbd5e1; /* Warna cadangan jika gambar belum ada */
+    background-color: #cbd5e1;
 }
 
 .project-info {
@@ -363,6 +365,7 @@ body{
     display: block;
     color: #172554;
     font-size: 14px;
+    text-decoration: none;
 }
 
 .info-item span {
